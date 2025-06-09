@@ -28,7 +28,9 @@ npm install
 ```
 
 ### 3. Create .env
+```bash
 JWT_SECRET=yourSuperSecretKey
+```
 
 ### 4. ⚡ Start the Server
 ```bash
