@@ -19,6 +19,7 @@ Here’s how to set up AquaMaster on your aquarium system.
 ### 1. Clone the Repo
 ```bash
 git clone https://github.com/yourusername/aquamaster.git
+```
 
 ### 2. Install Backend Dependencies
 ```bash
