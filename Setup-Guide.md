@@ -33,6 +33,7 @@ JWT_SECRET=yourSuperSecretKey
 ### 4. ⚡ Start the Server
 ```bash
 node server.js
-Now visit: http://your-ip:3000
 ```
+Now visit: http://your-ip:3000
+
 
