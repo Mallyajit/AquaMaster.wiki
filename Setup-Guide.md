@@ -19,3 +19,17 @@ Here’s how to set up AquaMaster on your aquarium system.
 ### 1. Clone the Repo
 ```bash
 git clone https://github.com/yourusername/aquamaster.git
+
+### 2. Install Backend Dependencies
+```bash
+cd aquamaster/backend
+npm install
+
+### 3. Create .env
+JWT_SECRET=yourSuperSecretKey
+
+### 4. ⚡ Start the Server
+```bash
+node server.js
+Now visit: http://your-ip:3000
+
