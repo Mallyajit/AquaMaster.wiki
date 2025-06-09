@@ -25,6 +25,7 @@ git clone https://github.com/yourusername/aquamaster.git
 ```bash
 cd aquamaster/backend
 npm install
+```
 
 ### 3. Create .env
 JWT_SECRET=yourSuperSecretKey
@@ -33,4 +34,5 @@ JWT_SECRET=yourSuperSecretKey
 ```bash
 node server.js
 Now visit: http://your-ip:3000
+```
 
